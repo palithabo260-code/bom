@@ -1,0 +1,7 @@
+[style.css](https://github.com/user-attachments/files/23395576/style.css)
+![waste](https://github.com/user-attachments/assets/ca28bc98-d69d-4f92-a3ed-7d114e7908ff)[services.html](https://github.com/user-attachments/files/23395584/services.html)
+[script.js](https://github.com/user-attachments/files/23395582/script.js)
+[index.html](https://github.com/user-attachments/files/23395580/index.html)
+![haa](https://github.com/user-attachments/assets/b2389e11-3eea-478a-9aab-28cb8d595452)
+[contact.html](https://github.com/user-attachments/files/23395579/contact.html)
+[contact.css](https://github.com/user-attachments/files/23395578/contact.css)
